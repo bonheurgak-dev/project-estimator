@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//tmp/**)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 *)",
+      "Bash(pip show *)",
+      "Bash(pip3 install *)",
+      "Bash(pipx install *)",
+      "Bash(~/.local/share/pipx/venvs/streamlit/bin/python -c \"import streamlit; print\\(streamlit.__version__\\)\")",
+      "Bash(~/.local/share/pipx/venvs/streamlit/bin/python --version)",
+      "Bash(echo \"streamlit python: $\\(~/.local/share/pipx/venvs/streamlit/bin/python --version\\)\")",
+      "Bash(~/.local/share/pipx/venvs/streamlit/bin/python *)",
+      "Bash(~/.local/share/pipx/venvs/streamlit/bin/streamlit run *)",
+      "Bash(curl -s http://localhost:8501)",
+      "Bash(~/.local/share/pipx/venvs/streamlit/bin/pip install *)",
+      "Bash(~/.local/share/pipx/venvs/streamlit/bin/playwright install *)"
+    ]
+  }
+}

@@ -1,0 +1,1462 @@
+{
+  "client_name": "Acme Ltd",
+  "users": 10,
+  "pricing_model": "Hourly",
+  "hourly_tier": "Premium",
+  "currency": "RWF",
+  "license_included": "No",
+  "companies": 3,
+  "import_files": 10,
+  "mvps": {
+    "0": [
+      {
+        "label": "Project Kick-Off",
+        "active": false,
+        "complexity": "High",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Odoo Set up",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Master Data Migration",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Training",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Project management",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "1": [
+      {
+        "label": "Supplier & Price Management",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Purchase Requisition (PR) (Internal)",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Request for Quotation (RFQ)",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Purchase Order (PO)",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Downpayments  (DP) to Suppliers",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Receipt of Goods and Services",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Supplier Payment",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "development",
+        "is_custom": false
+      },
+      {
+        "label": "Return of Goods",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Reordering Rules",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Supplier Portal",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Inter-Company Procurement",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "development",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "2": [
+      {
+        "label": "Create and Manage Bills of Materials",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Product Lifecycles",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Manufacturing Orders",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Use Resources and Work orders",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Plan Material Resources",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Plan Production",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Manufacturing process and Quality checks",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Plan and manage maintenance",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Repairs",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manufacturing Reporting",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "3": [
+      {
+        "label": "Set up Warehouses and Inventory Locations",
+        "active": true,
+        "complexity": "High",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Receive goods",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Apply Landed Costs",
+        "active": true,
+        "complexity": "High",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Store and manage goods (Stock Take & Valuation)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Transfer goods internally",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Pick & pack goods",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Deliver goods",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Return goods",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up and manage shipping methods",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Control Quality of incoming and outgoing goods",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up Inventory Reporting",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "4": [
+      {
+        "label": "Manage Email Marketing Campaigns",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up Marketing Analysis / Reporting",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Use Marketing Automations (email, WhatsApp, SMS)",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Use Social Marketing (via Social Media)",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage 2-way communications",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "5": [
+      {
+        "label": "Receive / Create the lead",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Assign Lead to a Salesperson",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Categorise and Segment Leads",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage the CRM Pipeline",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Convert Lead to Opportunity / Order",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up CRM reporting",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "6": [
+      {
+        "label": "Configure Pricelists and Promotions",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Quotations",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Sale Orders",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Subscriptions",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up and manage Point of Sale (POS)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage eCommerce shop (website)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Initiate Product/Service Delivery (physical/digital)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up and manage Payment Methods",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Invoice customers",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Receive Customer Payments",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage After Sales Services (Helpdesk)",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Customer Returns and Refunds",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up Sales Reporting",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "7": [
+      {
+        "label": "Project Management",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Project Planning",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Create and manage project tasks",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Create (reusable) Project Templates",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Add Project planning (incl. GANTT charts)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Create Project Budgets",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up Project Analytic Accounting",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Receive Vendor Bills based on material purchases, resource use, and services received",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Invoice customers based on timesheets, resources and milestones",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Track Timesheets",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Issue Inventory Resources",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up Project Reporting",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "8": [
+      {
+        "label": "Accounting Basics",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "Manage Accounts Receivable (Customer Invoices; Debit Notes; Register Incoming Payments)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Aged Receivables and Customer follow-ups",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Accounts Payable (Vendor Bills; Credit Notes; Register Outgoing Payments)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Deferred Revenues and Expenses",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Register Financial Transactions from external sources (Banks; Payment acquirers)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Perform Reconciliation (manual and automated)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Fixed Assets",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up Analytic Accounting",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up Financial Budgeting",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up Financial Reporting (standard)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up Custom financial reporting (Management / Internal)",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Foreign Exchange and Multi-Currency set-up",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "9": [
+      {
+        "label": "Manage Recruitment",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Employee details",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Set up Appraisals",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "development",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Time-off",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Employee Contracts",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Employee Expenses",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Manage Payroll",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "development",
+        "is_custom": false
+      },
+      {
+        "label": "Set up HR self-service",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "development",
+        "is_custom": false
+      },
+      {
+        "label": "Appraisal",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Self - Service",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Payroll",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      }
+    ],
+    "10": [
+      {
+        "label": "EBM",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "11": [
+      {
+        "label": "Approvals",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "User Set Up",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Go-Live Data Migration",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "UAT Support",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "Go-Live support",
+        "active": true,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": false
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ],
+    "12": [
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      },
+      {
+        "label": "",
+        "active": false,
+        "complexity": "Low",
+        "priority": "Must Have",
+        "impl_type": "standard",
+        "is_custom": true
+      }
+    ]
+  }
+}
